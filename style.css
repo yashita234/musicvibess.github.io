@@ -1,0 +1,448 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.topnav {
+    overflow: hidden;
+    background-color: #333;
+}
+.topnav a {
+    float: left;
+    color: rgba(100, 121, 237, 0.863);
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+}.topnav a:hover {
+    background-color: #ddd;
+    color: black;
+}
+.topnav a.active {
+    background-color: #0c9ef3ea;
+    color: black;
+}
+.lanadelrey2 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-size: 20px;
+  background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+  padding: 20px 0;
+  font-family: Arial, sans-serif;
+}
+.footer {
+  font-size: 15px;
+  margin-top: 20px;
+  color: #666;
+  background-color: #ffff;
+}
+
+.charts {
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+}
+
+.intro {
+    text-align: center;
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+.intro {
+    text-align: center;
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: linear-gradient(145deg, #1a1a22, #22222c);
+    padding: 20px;
+    border-radius: 18px;
+    transition: 0.25s;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+    text-align: center;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+}
+
+.card h2 {
+    margin-top: 0;
+    color: white;
+}
+
+.card span {
+    color: #8ab4ff;
+    font-size: 14px;
+}
+
+.card span {
+    color: #8ab4ff;
+    font-size: 14px;
+}
+
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+}
+.lofi {
+  font-family: Arial, sans-serif;
+  background-color: #fdf6ff;
+  padding: 20px;
+}
+
+.lofi header {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.lofi h2 {
+  margin-top: 20px;
+  color: #666;
+}
+
+.lofi .song-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.lofi .card {
+  background-color: #fff0f6;
+  border-radius: 10px;
+  padding: 15px;
+  width: 200px;
+  position: relative;
+  border: 1px solid #eee;
+}
+
+.lofi .song-title {
+  font-size: 17px;
+  font-weight: bold;
+  color: #333;
+}
+
+.lofi .artist {
+  font-size: 15px;
+  color: #666;
+}
+
+.lofi .play-btn {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background-color: #ffb6d9;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 16px;
+  cursor: pointer;
+
+  text-decoration: none;  
+  color: black;            
+}
+
+.lofi h3 {
+  margin-top: 20px;
+  color: #666;
+}
+.pop_container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.pop_box {
+  border: 1px solid #ccc;
+  padding: 15px;
+  width: 200px;
+  border-radius: 10px;
+}
+
+.pop_box h3 {
+  margin-bottom: 10px;
+}
+
+.pop_box ul {
+  padding-left: 18px;
+}
+
+.pop_music {
+  background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+  padding: 20px 0;
+  font-family: Arial, sans-serif;
+}
+
+.pop_music h2 {
+  margin-left: 20px;
+  margin-top: 30px;
+}
+
+.pop_music .song-list {
+  display: flex;
+  gap: 15px;
+  padding: 10px 20px;
+  overflow-x: auto;
+}
+
+.pop_music .card {
+  min-width: 150px;
+  padding: 15px;
+  border-radius: 10px;
+  background-color: white;
+  border: 1px solid #ccc;
+  position: relative;
+  transition: 0.3s;
+}
+
+.pop_music .card:hover {
+  transform: scale(1.05);
+}
+
+.pop_music .song-title {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.pop_music .artist {
+  font-size: 14px;
+  color: gray;
+}
+
+.play-btn {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background-color: #ffb6d9;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 16px;
+  cursor: pointer;
+
+  text-decoration: none;  
+  color: black;        
+}
+.indian{
+ font-family: 'Poppins', sans-serif;
+  background: #fff5e1;
+  margin: 0;
+}
+
+.song-list {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+  overflow-x: auto;
+}
+
+.card {
+  min-width: 180px;
+  padding: 15px;
+  border-radius: 15px;
+  transition: 0.3s;
+  background: rgba(255,255,255,0.85);
+}
+
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+
+.song-title {
+  font-weight: bold;
+}
+
+.artist {
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.play-btn {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background-color: #fff;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+}
+
+.romantic {
+  background: linear-gradient(to right, #ffccd5, #f8b195);
+}
+.romantic .card {
+  background: rgba(255,255,255,0.6);
+}
+.romantic-title {
+  color: #ad1457;
+}
+
+.hype {
+  background: linear-gradient(to right, #ff9933, #ff5722);
+}
+.hype .card {
+  background: #1a1a1a;
+  color: white;
+}
+.hype .card:hover {
+  transform: scale(1.08);
+}
+.hype-title {
+  color: #bf360c;
+}
+
+
+.classical {
+  background: #f5e6ca;
+}
+.classical .card {
+  background: #fff8e1;
+  border: 1px solid #d4af37;
+}
+.classical-title {
+  color: #6d4c41;
+  font-family: serif;
+}
+
+.old {
+  background: #f3e5ab;
+}
+.old .card {
+  background: #fff;
+  border-left: 5px solid #c9a66b;
+}
+.old-title {
+  color: #8d6e63;
+}
+
+.sad {
+  background: linear-gradient(to right, #455a64, #78909c);
+}
+.sad .card {
+  background: rgba(0,0,0,0.4);
+  color: white;
+}
+.sad-title {
+  color: #cfd8dc;
+}
+
+.party {
+  background: linear-gradient(to right, #ff7043, #ffa726);
+}
+.party .card {
+  background: #2c2c2c;
+  color: white;
+  box-shadow: 0 0 10px #ff5722;
+}
+.party-title {
+  color: #e64a19;
+}
+
+.movie {
+  background: linear-gradient(to right, #212121, #424242);
+}
+.movie .card {
+  background: #333;
+  color: white;
+}
+.movie-title {
+  color: #ffd54f;
+}
+
+.item {
+  background: linear-gradient(to right, #ff4081, #ff80ab);
+}
+.item .card {
+  background: #fff;
+  color: black;
+  box-shadow: 0 0 15px #ff4081;
+}
+.item-title {
+  color: #c2185b;
+}
+.upbeat_music {
+  padding: 20px;
+}
+
+.upbeat h2 {
+  margin-top: 20px;
+  color: #666;
+}
+
+.upbeat .song-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.upbeat .card {
+  background-color: #b8d2ef;
+  padding: 20px 0;
+  font-family: Arial, sans-serif;
+  border-radius: 10px;
+  width: 200px;
+  position: relative;
+  border: 1px solid #427ed8;
+}
+
+.upbeat .song-title {
+  font-size: 17px;
+  font-weight: bold;
+  color: #333;
+}
+
+.upbeat .artist {
+  font-size: 15px;
+  color: #666;
+}
+
+.upbeat .play-btn {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background-color: #ffb6d900;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 16px;
+  cursor: pointer;
+
+  text-decoration: none;  
+  color: black;            
+}
+.upbeat {
+  background: linear-gradient(135deg, #aa9df3, #8db0ed);
+  padding: 20px 0;
+  font-family: Arial, sans-serif;
+}
